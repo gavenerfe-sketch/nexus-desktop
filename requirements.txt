@@ -1,0 +1,13 @@
+customtkinter
+tkinterdnd2
+pyautogui
+AppOpener
+SpeechRecognition
+openai
+Pillow
+psutil
+pyaudiowpatch
+pywin32
+faster-whisper
+# faster-whisper currently passes metadata_errors to av.open; PyAV 19 removed it.
+av>=11,<19

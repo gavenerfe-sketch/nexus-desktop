@@ -2,3 +2,7 @@
 __pycache__/
 venv/
 .vscode/
+wala ka jowa
+/build/
+/dist/
+/installer-output/
